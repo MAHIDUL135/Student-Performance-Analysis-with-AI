@@ -1,0 +1,4 @@
+project_id = "ggdyarpltlwyiroavbxq"
+
+[functions.predict-performance]
+verify_jwt = false
